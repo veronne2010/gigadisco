@@ -1,6 +1,6 @@
 # Gigadisco
 
-Giradischi hi-fi domestico anni '70 per Android. Mostra come "disco" qualunque brano
+Giradischi hi-fi domestico anni '70 per Android (schermo orizzontale). Mostra come "disco" qualunque brano
 stia suonando sul telefono (Spotify, YouTube Music, ecc.): plinto in noce, piatto con strobo,
 braccio con puntina, tasti 33/45 giri e un leggero effetto "vecchio impianto".
 

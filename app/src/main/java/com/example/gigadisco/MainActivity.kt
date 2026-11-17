@@ -76,7 +76,12 @@ class MainActivity : Activity() {
         v.artist = m?.getString(MediaMetadata.METADATA_KEY_ARTIST) ?: m?.getString(MediaMetadata.METADATA_KEY_ALBUM_ARTIST) ?: ""
         v.art = m?.getBitmap(MediaMetadata.METADATA_KEY_ALBUM_ART) ?: m?.getBitmap(MediaMetadata.METADATA_KEY_ART)
             ?: m?.getBitmap(MediaMetadata.METADATA_KEY_DISPLAY_ICON)
-        v.playing = c.playbackState?.state == PlaybackState.STATE_PLAYING
+        val st = c.playbackState
+        v.playing = st?.state == PlaybackState.STATE_PLAYING
+        v.posMs = st?.position ?: 0L
+        v.posAt = st?.lastPositionUpdateTime ?: 0L
+        v.speed = st?.playbackSpeed ?: 1f
+        v.durMs = m?.getLong(MediaMetadata.METADATA_KEY_DURATION) ?: 0L
     }
 
     private fun hasAccess() =
